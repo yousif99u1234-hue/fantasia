@@ -23,7 +23,10 @@ body{font-family:'Thmanyah Sans','thmanyahsans','IBM Plex Sans Arabic',sans-seri
 header{padding:44px 0 40px}
 .for{color:#ff4b45;font-weight:500}
 h1{font-size:clamp(40px,11.5vw,88px);line-height:1.2;margin:10px 0 14px}
-.intro{font-size:clamp(18px,2.6vw,22px);color:#e4e4e4;max-width:640px}
+.intro{font-size:clamp(20px,3.2vw,27px);line-height:1.5;font-weight:700}
+.pain{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px;color:#e4e4e4}
+.pain li{display:flex;gap:12px}
+.pain li::before{content:"";width:9px;height:9px;background:#ff4b45;flex:none;margin-top:.6em}
 .path{list-style:none;display:flex;margin-top:32px;font-weight:700;font-size:clamp(12.5px,3.5vw,20px);align-items:center;justify-content:space-between}
 .path .gap{flex:1;display:flex;align-items:center;margin:0 5px;min-width:0}
 .path .gap::before{content:"";flex:1;height:2px;background:#fff}
@@ -61,7 +64,13 @@ header{padding:68px 0 60px}
 <header class="dark"><div class="in">
 <p class="for">ملاحظات لفنتازيا</p>
 <h1>من الريل إلى الطلب</h1>
-<p class="intro">أستاذ عقيل، أتابعكم من سنين وذوقكم كلش يعجبني. مشيت طريق الزبون من الريل لحد الطلب، ولگيت أربع نقاط ممكن يتوقف بيها، ويا حل لكل وحدة.</p>
+<p class="intro">559 ألف متابع، وطريق الطلب مقطوع بأربع أماكن.</p>
+<ul class="pain">
+<li>الزبون اللي عجبه الريل يفتح البايو، وما يلگي رابط يوصله للمتجر.</li>
+<li>بدلة بـ850 ألف دينار ممكن تضيع بيعتها، لأن الموقع ما يستلم الطلب.</li>
+<li>اللي يسأل «شكد سعره» وما يجيه جواب سريع، ممكن يشتري من غيركم.</li>
+<li>وكل ريل ينتشر، يزيد عدد الزباين اللي يضيعون بنفس الطريق.</li>
+</ul>
 <ol class="path" aria-label="طريق الزبون والنقاط الأربع">
 <li>الريل</li><li class="gap"><b>1</b></li><li>الموقع</li><li class="gap"><b>2</b></li><li>التطبيق</li><li class="gap"><b>3</b></li><li>الطلب</li><li class="gap"><b>4</b></li><li>التوصيل</li>
 </ol>
